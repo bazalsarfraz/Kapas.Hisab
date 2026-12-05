@@ -28,7 +28,7 @@ Kapas Hisaab is an offline-first mobile application built to replace traditional
 
 ## Documentation
 
-- **Interactive App Guide:** [View Complete Guide](https://bazalsarfraz786.github.io/kapas-hisaab-guide/)
+- **Interactive App Guide:** [View Complete Guide](https://bazalsarfraz.github.io/kapas-hisaab-guide/)
 
 ---
 
